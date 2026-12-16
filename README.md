@@ -43,12 +43,12 @@ t.me/Coinzradar_bot
 
 ## How selective it is
 
-In one 24-hour window the filter looked at **1,641 new Solana pairs and passed 94** — 5.7%. The other 1,547 were dropped for being too young or too thin, for failing the RugCheck score, for holder concentration, for an unlocked pool, for a creator holding too much, or for having too few holders.
+In one 24-hour window the filter looked at **1,641 new Solana pairs and passed 94**, which is 5.7%. The other 1,547 were dropped for being too young or too thin, for failing the RugCheck score, for holder concentration, for an unlocked pool, for a creator holding too much, or for having too few holders.
 
 ## Chains
 
-- **Solana** — full contract checks, as listed above.
-- **BNB Chain and Base** — market data only (liquidity, volume, age, buys and sells, holders). The contract is not read there, so an alert from those two chains is weaker than a Solana one.
+- **Solana**: full contract checks, as listed above.
+- **BNB Chain and Base**: market data only (liquidity, volume, age, buys and sells, holders). The contract is not read there, so an alert from those two chains is weaker than a Solana one.
 
 ## Run it yourself
 
@@ -77,15 +77,15 @@ python bot.py
 
 | Variable | Default | Meaning |
 | --- | --- | --- |
-| `TELEGRAM_BOT_TOKEN` | — | Token from BotFather |
+| `TELEGRAM_BOT_TOKEN` | none | Token from BotFather |
 | `SCAN_INTERVAL_SECONDS` | `90` | Seconds between scans |
 | `SCAN_LIMIT` | `40` | New tokens checked per scan |
 | `COINRADAR_DB` | `coinradar.db` | SQLite file for subscribers and sent alerts |
 
 ## Data sources
 
-- [Dexscreener](https://docs.dexscreener.com/) — pairs, liquidity, volume, trade counts, pair age
-- [RugCheck](https://rugcheck.xyz/) — mint and freeze authority, LP lock, holders, transfer fee, risk score
+- [Dexscreener](https://docs.dexscreener.com/): pairs, liquidity, volume, trade counts, pair age
+- [RugCheck](https://rugcheck.xyz/): mint and freeze authority, LP lock, holders, transfer fee, risk score
 
 Both are public and rate limited. The scanner keeps its polling modest for that reason.
 
@@ -93,8 +93,8 @@ Both are public and rate limited. The scanner keeps its polling modest for that 
 
 This repository is a standalone implementation of the Coinradar filter: the same checks and data sources, packaged to run on your own machine. The hosted bot is a separate deployment.
 
-It is a data filter, not a signal service. A token that passes every check can still go to zero — several do, sometimes within the hour. Nothing here is financial advice.
+It is a data filter, not a signal service. A token that passes every check can still go to zero. Several do, sometimes within the hour. Nothing here is financial advice.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
