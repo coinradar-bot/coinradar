@@ -3,7 +3,7 @@
 A free Telegram bot that watches new Solana tokens, runs a fixed set of rug checks on every one of them, and messages you only when a token gets through.
 
 - **Bot:** https://t.me/Coinzradar_bot
-- **Channel:** https://t.me/mexpumpcoins
+- **Channel:** https://t.me/mexcpumpcoins
 
 No signup, no wallet connection, no paid tier.
 
